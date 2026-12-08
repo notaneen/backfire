@@ -1,0 +1,14 @@
+# Compiled binaries
+/backfire
+*.exe
+*.test
+*.out
+
+# Local state & logs
+.backfire-state/
+*.log
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/
